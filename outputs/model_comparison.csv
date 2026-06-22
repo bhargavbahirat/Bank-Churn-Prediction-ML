@@ -1,0 +1,4 @@
+,Accuracy,Precision,Recall,F1-Score,ROC-AUC,Train Time (s)
+Logistic Regression,71.7,39.06,69.78,50.09,77.68,0.03
+Random Forest,82.45,55.49,69.53,61.72,85.73,2.66
+XGBoost,85.25,66.28,56.02,60.72,85.25,0.95
